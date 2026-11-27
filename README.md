@@ -28,13 +28,12 @@ Passionate about technology, problem-solving, clean code, and continuous learnin
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
 
-### Backend
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?styleailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white
-https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white
+### ⚙️ Backend
+https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white
 
-### Tools
+### 🧰 Tools & Platforms
 https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white
 https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white
 
-### AI
-https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white
+### 🤖 AI & Emerging Technologies
+https://img.shields.io/badge/AI_Concepts-412991?style=for-the-badge&logo=openai&logoColor=white
