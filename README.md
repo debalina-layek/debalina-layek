@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hi, I'm Debalina!
 
-<!--
-**debalina-layek/debalina-layek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Engineer with 12+ years of experience in web application development.
 
-Here are some ideas to get you started:
+I love transforming ideas into intuitive, scalable, and high-performance web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technologies
+JavaScript | TypeScript | Angular | React | Vue.js | NestJS | HTML | Tailwind CSS | Bootstrap | Postman | Git
+
+### 🏢 Industry Experience
+🛍️ Retail | ✈️ Travel & Hospitality | 🧬 Life Sciences
+
+### 🤖 Exploring
+AI technologies and their applications in modern software development.
+
+Passionate about technology, problem-solving, clean code, and continuous learning.
