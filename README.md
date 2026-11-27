@@ -34,9 +34,8 @@ Passionate about technology, problem-solving, clean code, and continuous learnin
 
 ### 🧰 Tools & Platforms
 
-https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white
-https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white
 
 ### 🤖 AI & Emerging Technologies
 
-https://img.shields.io/badge/AI_Concepts-412991?style=for-the-badge&logo=openai&logoColor=white
+![AI Content](https://img.shields.io/badge/AI_Concepts-412991?style=for-the-badge&logo=openai&logoColor=white
